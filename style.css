@@ -93,23 +93,66 @@
        padding: var(--spacing-md);
        display: flex;
        flex-direction: column;
-       align-items: center;  
+       width: 100%;
+       /*align-items: center;  */
    
     }
 
     .logo{
         height: 30px;
+        margin-right: auto;
+        
     }
     
     nav ul {
         display: flex;
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: right;
         gap: var(--spacing-md);
 
      }
 
-     
+   .hero{
+        background-image: url(assets/landing.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        height: 450px;
+        width: 100%;
+        overflow: hidden;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
     
-  }
+   }
 
+/*.hero-overlay {
+  display: flex;
+  flex-direction: column;   /* Elementos uno debajo de otro
+  justify-content: center;  /* Centrado vertical: mueve el texto al medio de la imagen 
+  align-items: center;      /* Centrado horizontal 
+  text-align: center;
+  height: 100%;             /* Importante para que el centrado funcione respecto al alto del Hero 
+  background-color: rgba(0, 0, 0, 0.5); 
+}*/
+
+    .hero-content {
+        color: var(--color-text-primary);
+        text-align: center;
+
+    }
+
+    .hero-content h1 {
+        font-size: var(--font-size-xl); /* 32px para móvil */
+     }
+
+     .hero-content p {
+         font-size: var(--font-size-base); /* 16px */
+        line-height: 1.4;
+    }
+
+
+   }
+
+   
+    
