@@ -1,0 +1,125 @@
+/* 1. Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff; /* Fondo oscuro de Spotify */
+    color: white;
+}
+
+/* 2. Navegación (Header) [cite: 3] */
+header {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navegation {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+}
+
+.navegation li {
+    margin-left: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logo {
+    height: 40px;
+    margin-right: auto; /* Empuja el menú a la derecha */
+}
+
+/* 3. Hero Section (Landing) [cite: 4, 5] */
+.imagen {
+    height: 100vh;
+    background-image: url('assets/landing.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.imagen h1 {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.imagen h2 {
+    font-size: 24px;
+    font-weight: normal;
+    max-width: 600px;
+}
+
+/* 4. Sección "What's on Spotify" [cite: 8] */
+.titulo {
+    padding: 50px 0;
+    text-align: center;
+    border-bottom: 2px solid #1DB954; /* Línea verde característica */
+    width: 200px;
+    margin: 0 auto;
+}
+
+/* 5. Iconos y Características (Grid) [cite: 6, 10, 11] */
+.music, .quality, .devices {
+    display: inline-block;
+    width: 30%;
+    text-align: center;
+    padding: 50px 20px;
+    vertical-align: top;
+    align-items: center;
+}
+
+.music-icon, .quality-icon, .devices-icon {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+/* 6. Sección de Información Inferior [cite: 14, 18, 20, 23] */
+.informacion {
+    background-color: #1DB954; /* Fondo Verde Spotify */
+    color: white;
+    padding: 80px 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.informacion h1 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+}
+
+.informacion h2 {
+    margin-top: 20px;
+    border-bottom: 2px solid white;
+    display: inline-block;
+}
+
+.informacion p {
+    margin: 15px 0 30px 0;
+    max-width: 300px;
+}
+
+.spotify-app {
+    width: 250px;
+    display: block;
+    margin: 40px auto;
+}
+h2 {
+    color: 1db954;
+}
