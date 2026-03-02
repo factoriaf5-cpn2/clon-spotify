@@ -192,14 +192,14 @@
     padding: var(--spacing-xl) var(--spacing-md);
 }
 
-/* 2. El Contenedor Grid */
-.kayne-container { /* Mantengo 'kayne' porque así lo tienes en tu HTML actual */
-    display: grid;
-    grid-template-areas:
-        "contenido"
-        "imagen";
-    gap: var(--spacing-lg);
-}
+/* 2. El Contenedor Grid para desktop y tables*/
+    .kayne-container { 
+        display: grid;
+        grid-template-areas:
+            "contenido"
+            "imagen";
+        gap: var(--spacing-lg);
+    }
 
 /* 3. La imagen y el logo (Corregido el nombre a Kanye-image con K mayúscula) */
 .kanye-image {
@@ -255,3 +255,4 @@
     margin: 0 auto; /* Centra el bloque de texto */
 }
 
+    
