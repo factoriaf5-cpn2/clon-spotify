@@ -69,7 +69,7 @@
     font-size: var(--font-size-base);
     color: var(--color-bg-dark);
     line-height: 1.5;
-
+}
     h1{
         font-size: var(--font-size-2xl);
         font-weight: var(--font-weight-bold);
@@ -119,12 +119,12 @@
         display: flex;
         height: 450px;
         width: 100%;
-        overflow: hidden;
         justify-content: center;
         text-align: center;
         flex-direction: column;
-    
+        background-color: rgba(0, 0, 0, 0.5);    
    }
+
 
 /*.hero-overlay {
   display: flex;
@@ -150,9 +150,108 @@
          font-size: var(--font-size-base); /* 16px */
         line-height: 1.4;
     }
+    .features-container{
+        display: grid;
+        grid-template-columns: 1fr; /*una sola columan para el movil*/
+        gap:var(--spacing-lg);
+        padding:var(--spacing-xl) var(--spacing-md);
+        text-align: center;
+      
+    }
+
+    .features-item{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .features-img{
+        width: 100px;
+        height: auto;
+        margin-bottom: var(--spacing-md);
+        
+    }
+
+        .features-item img {
+        width: 80px;           /* Tamaño ideal para iconos en móvil */
+        height: auto;          /* Mantiene la proporción */
+        margin-bottom: var(--spacing-md);
+    }
+
+.features h2 {
+    text-align: center; /* Esto lo moverá al medio */
+    margin-top: var(--spacing-lg);
+}
 
 
-   }
-
-   
     
+    /* 1. La Sección (El fondo verde) */
+.kanye-section {
+    background-color: var(--color-brand);
+    color: var(--color-text-primary);
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+/* 2. El Contenedor Grid */
+.kayne-container { /* Mantengo 'kayne' porque así lo tienes en tu HTML actual */
+    display: grid;
+    grid-template-areas:
+        "contenido"
+        "imagen";
+    gap: var(--spacing-lg);
+}
+
+/* 3. La imagen y el logo (Corregido el nombre a Kanye-image con K mayúscula) */
+.kanye-image {
+    grid-area: imagen;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.kanye-image img:first-child {
+    width: 100%;
+    max-width: 200px; /* Ajustado para que no sea tan pequeño ni tan grande */
+    height: auto;
+    border-radius: 20px;
+}
+
+.kanye-image img:last-child {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px; /* Aquí es donde controlamos el tamaño del logo blanco */
+    height: auto;
+    z-index: 10;
+}
+
+.kanye-text {
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+}
+.Kanye-title {
+    color: var(--color-text-primary);     /* Para que resalte sobre el verde */
+    text-align: center;        /* Centrado para la estética de Spotify */
+    font-size: var(--font-size-xl); /* Un tamaño grande (32px aprox) */
+    font-weight: var(--font-weight-bold); /* Que se vea imponente */
+    margin-bottom: var(--spacing-xl); /* Espacio generoso antes de los textos */
+    padding: 0 var(--spacing-md); /* Evita que las letras toquen los bordes del móvil */
+}
+
+.kanye-text h3{
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold); /* Negrita estilo Spotify */
+    margin-bottom: var(--spacing-xs);
+}
+
+.kanye-text p {
+    font-size: var(--font-size-base);
+    color: var(--color-text-primary);
+    line-height: 1.4;
+    max-width: 90%; /* Evita que el texto toque los bordes del celular */
+    margin: 0 auto; /* Centra el bloque de texto */
+}
+
