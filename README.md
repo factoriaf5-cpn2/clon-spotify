@@ -6,7 +6,8 @@ Este proyecto es una recreación fiel de la página de aterrizaje de Spotify, de
 El mayor desafío fue la sección de Kanye West. Se logró replicar el diseño original que incluye:
 
 Un Grid de 3 columnas en escritorio para separar el título, los puntos de información y la imagen del dispos
-Uso de Pseudoelementos (::after) para crear la línea decorativa blanca debajo del título, ajustada dinámicamente al ancho del texto.
+Uso de Pseudoelementos (::after) para crear la
+ línea decorativa blanca debajo del título, ajustada dinámicamente al ancho del texto.
 
 Posicionamiento Absoluto para colocar el logotipo de Spotify blanco flotando entre las columnas, tal cual el diseño oficial.
 

@@ -87,15 +87,13 @@
     }
 
     /* maquetacion mobile*/
-    header{
-       background-color: var(--color-text-primary);
-       height: auto;
-       padding: var(--spacing-md);
-       display: flex;
-       flex-direction: column;
-       width: 100%;
-       /*align-items: center;  */
-   
+      header {
+    background-color: var(--color-text-primary);
+    padding: var(--spacing-md);
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, menú a la derecha */
+    align-items: center; 
+    width: 100%;  
     }
 
     .logo{
@@ -110,6 +108,22 @@
         justify-content: right;
         gap: var(--spacing-md);
 
+     }
+     .bar {
+      display: block;
+      width: 25px;
+      height:3px;
+      margin: 5px auto;
+      background-color: var(--color-brand);
+
+     }
+
+     .menu-toggle{
+      display:none;
+      flex-direction: column;
+      cursor: pointer;
+      margin-left: auto;
+      z-index: 100;
      }
 
    .hero{
@@ -182,7 +196,32 @@
     text-align: center; /* Esto lo moverá al medio */
     margin-top: var(--spacing-lg);
 }
+@media (max-width: 768px) {
+    /* 1. Mostramos el botón hamburguesa */
+    .menu-toggle {
+        display: flex;
+    }
 
+    /* 2. Convertimos la lista en un menú desplegable vertical */
+    nav ul {
+        display: none; /* Oculto por defecto */
+        flex-direction: column;
+        position: absolute;
+        top: 60px; /* Ajusta según el alto de tu header */
+        left: 0;
+        width: 100%;
+        background-color: var(--color-text-primary);
+        padding: var(--spacing-md);
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        z-index: 99;
+        text-align: center;
+    }
+
+    /* 3. La clase que el JavaScript activará */
+    nav ul.nav-list_visible {
+        display: flex;
+    }
+}
 @media (min-width: 1024px) {
   
   /* Esto es lo que falta para que se ponga horizontal */
