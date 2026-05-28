@@ -1,0 +1,431 @@
+:root {
+    /* COLORES */
+    --color-brand: #1db954;
+    --color-brand-hover: #1ed760;
+    --color-bg-dark: #191414;
+    --color-bg-secondary: #282828;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #b3b3b3;
+    --color-text-muted: #6a6a6a;
+    --color-border: #333333;
+    
+    /* ESPACIADO */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 4rem;
+    
+    /* RADIOS */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-full: 500px;
+    
+    /* FUENTE */
+    --font-primary: "Montserrat", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-primary);
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== MÓVIL (BASE) ===== */
+.header { 
+    display: flex;
+    background-color: var(--color-bg-dark);
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm) var(--spacing-md);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.header_logo {
+    max-width: 5rem;
+}
+
+/* Menú hamburguesa - visible en móvil */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 101;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-text-primary);
+    transition: all 0.3s ease;
+}
+
+/* Menú de navegación - oculto por defecto en móvil */
+.header_nav {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 250px;
+    background-color: var(--color-bg-secondary);
+    flex-direction: column;
+    padding: 80px var(--spacing-lg);
+    gap: var(--spacing-lg);
+    box-shadow: -2px 0 5px rgba(0,0,0,0.5);
+    z-index: 100;
+}
+
+.header_nav.visible {
+    display: flex;
+}
+
+/* Animación del hamburguesa */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+.nav_link {
+    color: var(--color-text-primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background-image: url('assets/landing.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero_content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: var(--spacing-lg);
+}
+
+.hero_title {
+    font-size: 3rem; /* Reducido para móvil */
+    font-weight: 900;
+    margin-bottom: var(--spacing-md);
+}
+
+.hero_text {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+}
+
+/* FEATURES PRIMARY */
+.features-primary {
+    padding: var(--spacing-xl) var(--spacing-md);
+    text-align: center;
+    background-color: var(--color-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.features_primary_title {
+    font-size: 2rem; /* Reducido para móvil */
+    margin-bottom: var(--spacing-sm);
+    font-weight: 700;
+    text-align: center;
+}
+
+.sub_bar {
+    height: 2px;
+    width: 280px; /* Reducido para móvil */
+    background-color: var(--color-brand-hover);
+    margin-bottom: var(--spacing-lg);
+}
+
+.features_primary_grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 columna en móvil */
+    gap: var(--spacing-lg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature_card {
+    text-align: center;
+    padding: var(--spacing-lg);
+}
+
+.feature_card_icon {
+    max-width: 4rem; /* Reducido para móvil */
+    margin: 0 auto var(--spacing-md);
+}
+
+.feature_card_title {
+    font-size: 1.3rem;
+    color: var(--color-brand);
+    margin-bottom: var(--spacing-sm);
+    font-weight: 700;
+}
+
+.feature_card_text {
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+}
+
+/* FEATURES SECONDARY */
+.features-secondary {
+    background-color: var(--color-brand);
+    padding: var(--spacing-xl) var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+}
+
+.features-secondary_container {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 columna en móvil */
+    gap: var(--spacing-xl);
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.features-secondary_title {
+    font-size: 2rem;
+    margin: 10px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.sub_bar_secondary {
+    height: 2px;
+    width: 400px;
+    background-color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+}
+
+.feature_item {
+    margin-bottom: var(--spacing-lg);
+    text-align: left;
+}
+
+.feature_item_title {
+    font-size: 1.3rem;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text-primary);
+    font-weight: 700;
+}
+
+.feature_item_text {
+    color: var(--color-text-primary);
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* ===== CONTENEDOR DE MEDIA SECONDARY ===== */
+.features-secondary_media {
+    display: flex;
+    flex-direction: row;  /* Coloca los elementos en fila */
+    align-items: center;   /* Centra verticalmente */
+    justify-content: center;
+    gap: var(--spacing-md); /* Espacio entre imagen e icono */
+    order: -1; 
+    width: 100%;
+}
+
+/* App screenshot - oculta en móvil */
+.features-secondary_app {
+    display: none;
+    max-width: 200px; /* Tamaño controlado para móvil cuando se muestre */
+}
+
+/* Icono - visible en móvil pero AL LADO de la imagen */
+.features-secondary_icon {
+    max-width: 3rem;
+    display: block; /* Visible en móvil */
+    position: static; /* IMPORTANTE: quitamos el absolute */
+    transform: none;  /* Quitamos la transformación */
+}
+
+/* ===== ESTILOS TABLET ===== */
+@media (min-width: 768px) {
+    .hero_title {
+        font-size: 3.5rem;
+    }
+    
+    .features_primary_title {
+        font-size: 2.2rem;
+    }
+    
+    .sub_bar {
+        width: 350px;
+    }
+    
+    .features_primary_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .features-secondary_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Mostramos la app en tablet */
+    .features-secondary_app {
+        display: block;
+        max-width: 250px;
+    }
+    
+    /* Icono se mantiene al lado */
+    .features-secondary_icon {
+        max-width: 3.5rem;
+    }
+    
+    .features-secondary_media {
+        order: 0; 
+        justify-content: flex-start; /* Alinea a la izquierda */
+    }
+    
+    .sub_bar_secondary {
+        width: 400px;
+       
+    }
+}
+
+/* ===== ESTILOS DESKTOP ===== */
+@media (min-width: 1024px) {
+    /* Ocultamos hamburguesa en desktop */
+    .hamburger {
+        display: none;
+    }
+    
+    .header_nav {
+        display: flex;
+        position: static;
+        width: auto;
+        background-color: transparent;
+        flex-direction: row;
+        padding: 0;
+        box-shadow: none;
+    }
+    
+    /* App más grande en desktop */
+    .features-secondary_app {
+        display: block;
+        max-width: 300px;
+    }
+    
+    /* Icono más grande en desktop */
+    .features-secondary_icon {
+        max-width: 4rem;
+    }
+    
+    .features-secondary_media {
+        justify-content: flex-start;
+        gap: var(--spacing-lg); /* Más espacio en desktop */
+    }
+    
+    .hero_title {
+        font-size: 4rem;
+    }
+    
+    .hero_text {
+        font-size: 1.2rem;
+    }
+    
+    .features_primary_title {
+        font-size: 2.5rem;
+    }
+    
+    .sub_bar {
+        width: 380px;
+    }
+    
+    .features_primary_grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-xl);
+    }
+    
+    .feature_card_icon {
+        max-width: 5rem;
+    }
+    
+    .feature_card_title {
+        font-size: 1.5rem;
+    }
+    
+    .features-secondary_title {
+        font-size: 2.5rem;
+    }
+    
+    .sub_bar_secondary {
+        width: 480px;
+    }
+    
+    .feature_item {
+        text-align: center;
+    }
+    
+    .feature_item_title {
+        font-size: 1.5rem;
+    }
+}
+
+/* ===== ESTILOS DESKTOP GRANDE ===== */
+@media (min-width: 1440px) {
+    .features-secondary_app {
+        max-width: 350px;
+    }
+    .features-secondary_icon {
+        max-width: 4.5rem;
+    }
+}
