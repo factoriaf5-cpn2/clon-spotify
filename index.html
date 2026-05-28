@@ -1,18 +1,231 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Spotify Clone</title>
-    <!-- don't forget to link your styles -->
-  </head>
-  <body>
-    Premium Discover Help Download Music for everyone. Spotify is now free on mobile, tablet and computer. Listen to the
-    right music, wherever you are. What’s on Spotify? Millions of Songs There are millions of songs on Spotify HD Music
-    Listen to music as if you were listening live Stream Everywhere Stream music on your smartphone, tablet or computer
-    It’s as yeezy as Kanye West. Search Know what you want to listen to? Just search and hit play. Browse Check out the
-    latest charts, brand new releases and great playlists for right now. Discover Enjoy new music every Monday with your
-    own personal playlist. Or sit back and enjoy Radio.
-  </body>
+
+<head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="assets/spotify-icon-white.png">
+    <link rel="stylesheet" href="./style.css">
+
+    <title>Spotify clone</title>
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+    <header>
+
+
+        <nav class="navbar">
+
+
+            <div class="logo">
+
+                <img src="assets/spotify-logo.png" alt="Spotify logo">
+
+            </div>
+
+
+            <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="navMenu">
+                ☰
+            </button>
+
+            <ul class="nav__menu" id="navMenu">
+
+                <li class="nav__item">
+                    <a class="nav__link" href="#premium">Premium</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="#discover">Discover</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="#help">Help</a>
+                </li>
+                <li class="nav__item">
+                    <a class="nav__link" href="#download">Download</a>
+                </li>
+            </ul>
+
+
+        </nav>
+
+
+
+    </header>
+
+
+
+
+
+
+    <main>
+
+        <section class="hero">
+
+
+            <div class="hero-content">
+
+
+                <h1>Music for everyone.</h1>
+
+
+                <div class="hero-p">
+                    <p>
+                        Spotify is now free on mobile, tablet and computer. Listen to the right music, wherever you are.
+                    </p>
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+
+
+
+
+        <section class="info">
+
+            <h2>What's on Spotify?</h2>
+
+            <div class="info-container">
+
+                <div class="info-item">
+
+                    <img src="assets/music-icon.png" alt="Music Icon ">
+                    <h3>
+                        Millions of songs
+                    </h3>
+
+                    <p>
+                        There are millions of songs on Spotify.
+                    </p>
+
+                </div>
+
+
+
+                <div class="info-item">
+
+                    <img src="assets/high-quality-icon.png" alt="HD music icon">
+
+                    <h3>
+                        HD Music
+                    </h3>
+
+                    <p>
+                        Listen to music as if you were listening live.
+                    </p>
+                </div>
+
+                <div class="info-item">
+
+                    <img src="assets/devices-icon.png" alt="Devices icon">
+
+                    <h3>
+                        Stream Everywhere
+                    </h3>
+
+                    <p>
+                        Stream music on your smartphone, tablet, or computer.
+                    </p>
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <section class="promo">
+
+            <h2>It’s as yeezy as Kanye West.</h2>
+
+
+            <div class="promo-layout">
+
+                <article class="promo-content">
+
+
+                    <div class="promo-item">
+
+                        <h3>Search</h3>
+
+                        <p>
+                            Know what you want to listen to? Just search and hit play.
+                        </p>
+                    </div>
+
+                    <div class="promo-item">
+
+                        <h3>Browse</h3>
+
+                        <p>
+                            Check out the latest charts, brand new releases, and great playlists for right now.
+                        </p>
+                    </div>
+
+                    <div class="promo-item">
+
+                        <h3>Discover</h3>
+
+                        <p>
+                            Enjoy new music every Monday with your own personal playlist, or sit back and enjoy Radio.
+                        </p>
+                    </div>
+
+                </article>
+
+
+
+
+
+                <div class="separation">
+
+                    <img src="assets/spotify-icon-white.png" alt="Spotify icon white">
+
+
+                </div>
+
+
+
+
+                <div class="app-image">
+
+                    <img src="assets/spotify-app.jpg" alt="Image of Spotify´s app">
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+
+
+    <script src="script.js"></script>
+
+
+
+
+
+</body>
+
 </html>
