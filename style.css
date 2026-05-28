@@ -1,0 +1,326 @@
+/*variables para no  duplicar tanto  codigo*/
+:root {
+  --color-brand: #1db954;
+  /*vairable añadida por mi */
+  --color-hover: #41d474;
+  --color-bg: #191414;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b3b3b3;
+
+  --font-base: "Montserrat", Helvetica, Arial, sans-serif;
+  --font-size-base: 16px;
+
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+}
+
+/*reset css dado en el  github*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/*mis estilo (para movil)*/
+#bar-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /*importante para centrar el icono*/
+  position: relative;
+  z-index: 1000; /*tenemos que poner esto para que no se tape el contenido del menu */
+}
+
+#logo {
+  width: 40%;
+  height: auto;
+  max-width: 200px;
+  margin-left: 60px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#hero {
+  position: relative; /* necesario para la imagen absoluta */
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+#hero img {
+  /* Aseguramos una altura mínima para que el texto quepa */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; /* Ocupa todo el contenedor */
+  object-fit: cover; /* Cubre sin deformar(es lo correcto si  no la imagen se deforma al hacerse pequeña) */
+  z-index: -1;
+}
+
+.hero-text {
+  width: 100%;
+  max-width: 400px; /*le  ponemos un  maximo para mantener un tamaño agradable aunque la pantalla se expanda mas*/
+  text-align: center;
+  color: var(--color-text-primary);
+  font-family: var(--font-base); /*variables gabriel ,variables*/
+  font-size: var(--font-size-base);
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/*debo acostumbrarme a usar las variables de arriba*/
+.hero-text h1 {
+  margin-bottom: var(--spacing-lg);
+  font-weight: bolder;
+  font-size: 2.5rem; /*es lo mas cerca de poder ajustarlo a la imagen*/
+}
+
+.hero-btn {
+  background-color: var(--color-brand);
+  color: var(--color-text-primary);
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: var(--spacing-md);
+
+  /* Aumentar tamaño con padding */
+  padding: 0.75rem 1.5rem; /* vertical | horizontal */
+
+  /* Para que el botón no se desborde en móviles */
+  max-width: 100%;
+  white-space: nowrap; /* Evita que el texto se rompa en dos líneas si no quieres */
+
+  /* Opcional: transición suave para el hover */
+  transition: background-color 0.3s ease;
+}
+
+/*esto hace que haya hover*/
+.hero-btn:hover {
+  background-color: var(--color-hover); /* verde más claro al pasar el ratón */
+}
+
+/*estilos de la seccion features*/
+.feature {
+  display: flex;
+  flex-direction: column; /* apila los elementos verticalmente */
+  align-items: center; /* centra horizontalmente */
+  text-align: center; /* centra el texto (útil para párrafos) */
+  margin-bottom: var(--spacing-lg); /* separación entre features */
+}
+.features h2 {
+  text-align: center;
+  font-family: var(--font-base);
+  margin-top: var(--spacing-md);
+  /*estilo referente a la linea verde debajo de h2*/
+  text-decoration: underline;
+  text-decoration-color: var(--color-brand);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 8px; /* separación */
+}
+.feature img {
+  margin-top: var(--spacing-lg);
+  width: 100px; /* tamaño fijo para todas las imágenes */
+  height: auto; /* mantiene la proporción */
+  margin-bottom: var(--spacing-md); /* espacio debajo de la imagen */
+}
+
+.feature h3 {
+  width: 90%; /* tamaño fijo para todas las imágenes */
+  height: auto; /* mantiene la proporción */
+  margin-bottom: var(--spacing-md); /* espacio debajo de la imagen */
+  color: var(--color-brand);
+  font-weight: bold;
+}
+
+.feature p {
+  width: 50%;
+}
+
+/*estilos de la seccion*/
+.last_section {
+  background-color: var(--color-brand);
+  text-align: center;
+  padding: 10px;
+}
+
+.last_section h2 {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--color-text-primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+.last_section h3,
+.last_section p {
+  color: var(--color-text-primary);
+  width: 80%;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.icon {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.app-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px auto;
+}
+
+.footer {
+  text-align: center;
+  background-color: var(--color-brand);
+  padding-bottom: 20px;
+}
+
+/*menu hamburguesa*/
+/* ocultamos checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* icono */
+.menu-icon {
+  cursor: pointer;
+  width: 30px;
+  margin-right: 20px;
+}
+
+.menu-icon span {
+  display: block;
+  height: 3px;
+  background: var(--color-bg);
+  margin: 6px 0;
+}
+
+/* ocultar el menu en movil */
+nav {
+  position: absolute;
+  top: 70px; /* debajo del header */
+  right: 0;
+  width: 100%;
+  background: white;
+
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+#menu-toggle:checked ~ nav {
+  max-height: 300px;
+}
+
+nav a {
+  display: block;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ===== TABLET (min-width: 768px) ===== */
+@media (min-width: 768px) {
+  .menu-icon {
+    display: none; /* oculta el icono de hamburguesa */
+  }
+
+  nav {
+    position: static; /* quita la posición absoluta que tenía en móvil */
+    max-height: none; 
+    overflow: visible; /* asegura que se vea todo */
+    width: auto; /* que ocupe su contenido */
+    background: transparent; /* o el color que quieras, quizá blanco o transparente */
+    display: flex; /* para poner los enlaces en fila */
+    gap: 1rem; /* separación entre enlaces */
+    align-items: center; /* alineación vertical */
+    padding-right: 50px;
+  }
+
+  nav a {
+    display: inline-block; /* los enlaces ya no son bloque, sino en línea */
+    padding: 0.5rem 1rem; /* ajusta el padding */
+    border-bottom: none; /* quita la línea inferior del móvil */
+    font-family: var(--font-base);
+    font-size: large;
+
+  }
+
+  .features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-lg);
+  }
+  .features h2 {
+    width: 100%; /* para que el título ocupe toda la fila */
+    text-align: center;
+  }
+  .feature {
+    flex: 1 1 200px; /* que crezcan y se encojan, con un ancho base (el 1 funciona a mi entender como  un  booleano que indica que si puede adaptarse)*/
+    max-width: 300px;
+  }
+  .last_section {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; /* texto | icono | app */
+    gap: var(--spacing-lg);
+    align-items: center;
+  }
+
+  .last_section-text {
+    grid-column: 1;
+    max-width: 600px; /* ajusta este valor a tu gusto */
+    margin-left: auto;
+    margin-right: auto; /* centra el bloque horizontalmente dentro de la columna */
+    text-align: left;
+    text-align: center; /* alineación izquierda */
+  }
+
+  .last_section-text h2 {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .icon-wrapper {
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .app-image {
+    grid-column: 3;
+    max-width: 250px;
+    width: 100%;
+  }
+}
+
+/* ===== DESKTOP (min-width: 1024px) ===== */
+@media (min-width: 1024px) {
+  /* ajustes para escritorio */
+
+  .hero-btn {
+    display: none;
+  }
+}
