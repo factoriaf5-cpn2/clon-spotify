@@ -1,0 +1,114 @@
+@import url('https://fonts.google.com/specimen/Montserrat?query=montserrat');
+
+@import url('https://fonts.google.com/specimen/DM+Sans?query=dm+sans');
+
+:root {
+  /* Marca */
+  --color-brand: #1db954; /* Verde Spotify */
+  --color-brand-hover: #1ed760; /* Verde hover */
+
+  /* Fondos */
+  --color-bg-dark: #191414; /* Negro Spotify */
+  --color-bg-secondary: #282828; /* Gris oscuro tarjetas */
+
+  /* Textos */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b3b3b3;
+  --color-text-muted: #6a6a6a;
+
+  /* Bordes / separadores */
+  --color-border: #333333;
+
+  /* Tamaños */
+  --spacing-xs: 0.25rem; /*  4px */
+  --spacing-sm: 0.5rem; /*  8px */
+  --spacing-md: 1rem; /* 16px */
+  --spacing-lg: 2rem; /* 32px */
+  --spacing-xl: 4rem; /* 64px */
+  --spacing-2xl: 6rem; /* 96px */
+
+  /* Font */
+  --font-base: 'Montserrat', 'DM Sans', Helvetica, Arial, sans-serif;
+  
+  --font-size-xs: 0.75rem; /*  12px */
+  --font-size-sm: 0.875rem; /*  14px */
+  --font-size-base: 1rem; /*  16px */
+  --font-size-md: 1.125rem; /*  18px */
+  --font-size-lg: 1.5rem; /*  24px */
+  --font-size-xl: 2rem; /*  32px */
+  --font-size-2xl: 3rem; /*  48px */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+
+body {
+  font-family: var(--font-base);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-sm);
+  padding-bottom: var(--spacing-xs);
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+}
+
+.logo {
+  height: var(--spacing-lg);
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.links a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: var(--font-weight-medium);
+}
+
+.hero {
+  position: relative;
+  background: url('assets/landing.jpg') center/cover no-repeat;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.hero h1 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium );
+  margin-bottom: var(--spacing-md);
+}
+
+.features {
+  padding: var(--spacing-lg) var(--spacing-2xl);
+  text-align: center;
+}
+
+.features h2 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 3px solid var(--color-brand);
+  display: inline-block;
+  padding-bottom: var(--spacing-xs);
+}
